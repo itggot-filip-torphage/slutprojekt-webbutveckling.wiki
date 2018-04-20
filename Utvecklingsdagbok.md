@@ -1,3 +1,23 @@
+# 2018-04-20
+
+## Vad har jag gjort?
+
+* Blivit klar med skisserna
+* Gjort grid system och borde vara färdig med planeringen
+
+## Vad gick bra?
+
+* Att göra tydliga skisser så jag vet hur jag ska göra
+
+## Vad gick mindre bra?
+
+* Att vara produktiv, jag gjorde ändå en del saker på lektionen men fastnade på mått i skissen för grid systemet.
+
+## Vad ska jag göra nästa gång?
+
+* Ska göra färdigt planeringen på github
+* Börja med sidan
+
 # 2018-04-13
 
 ## Vad har jag gjort?
