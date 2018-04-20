@@ -18,6 +18,10 @@
 * Ska göra färdigt planeringen på github
 * Börja med sidan
 
+
+***
+
+
 # 2018-04-13
 
 ## Vad har jag gjort?
