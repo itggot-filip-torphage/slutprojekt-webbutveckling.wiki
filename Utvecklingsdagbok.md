@@ -1,3 +1,27 @@
+# 2018-04-27
+
+## Vad har jag gjort?
+
+* Börjat med att skapat sidornas struktur
+* Testat javascript
+
+## Vad gick bra?
+
+* Att lära mig nya saker genom experimentera
+
+## Vad gick mindre bra?
+
+* Att få igång sidans struktur helt.
+
+## Vad ska jag göra nästa gång?
+
+* Bli färdigt med grids, etc. (struktur)
+* Implementera javascript
+
+
+***
+
+
 # 2018-04-20
 
 ## Vad har jag gjort?
