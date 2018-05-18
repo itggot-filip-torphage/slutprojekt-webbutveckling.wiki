@@ -1,3 +1,26 @@
+# 2018-05-18
+
+## Vad har jag gjort?
+
+* Strukturerat förstasidan mer
+
+## Vad gick bra?
+
+* Att få till allting i ett gridsystem
+
+## Vad gick mindre bra?
+
+* Att få bilderna att passa, ska nog göra de mindre istället för samma storlek som grid systemet
+
+## Vad ska jag göra nästa gång?
+
+* Göra färdigt förstasidan
+* Börja med strukturen på de andra sidorna
+
+
+***
+
+
 # 2018-04-27
 
 ## Vad har jag gjort?
